@@ -24,11 +24,11 @@
     <string name="restore">Restore</string>
     <string name="backup">Back up</string>
     <string name="about">Apie</string>
-    <string name="scanQrCode">Scan a QR code</string>
+    <string name="scanQrCode">Skenuokite „QR“ kodą</string>
     <string name="showQrCode">Rodyti „QR“ kodą</string>
     <string name="editDetails">Redaguoti išsamumą</string>
-    <string name="scanQrCodeFromCamera">Scan from camera</string>
-    <string name="scanQrCodeFromGallery">Scan from gallery</string>
+    <string name="scanQrCodeFromCamera">Skenuoti iš fotoaparato kameros</string>
+    <string name="scanQrCodeFromGallery">Skenuoti iš galerijos</string>
     <string name="rename">Rename</string>
     <string name="changeIcon">Pakeisti piktogramą</string>
     <string name="search">Ieška/-oti</string>
@@ -62,7 +62,7 @@
     <string name="copiedToClipboard">Kodas nukopijuotas į iškarpinę</string>
     <string name="issuerHint">Išdavėja/-s (pvz.: „Google“ ar pan.)</string>
     <!-- Keep domain example.com as described in RFC6761 -->
-    <string name="usernameHint">Username (eg: john@example.com)</string>
+    <string name="usernameHint">Slapyvardis ar pan. (pvz.: džiugas@pavyzdys.lt)</string>
     <string name="typeHint">Tipas</string>
     <string name="algorithmHint">Algoritmas</string>
     <string name="digitsHint">Skaitmenys</string>
@@ -82,7 +82,7 @@
     <string name="qrCodeFormatError">„QR“ kodas yra neteisingo formato arba negali būti nuskaitytas</string>
     <string name="qrCodePhoneFactorError">This QR code is specifically for Microsoft Authenticator and is not compatible.\n\nSelect \"Set up a different Authenticator app\" or \"Configure app without notifications\" to obtain a compatible QR code.</string>
     <string name="duplicateAuthenticator">An authenticator with this secret key already exists</string>
-    <string name="scanSuccessful">QR code scanned successfully</string>
+    <string name="scanSuccessful">„QR“ kodas nuskaitytas sėkmingai!</string>
     <string name="pinMessage">Enter the pin associated with this QR code</string>
     <!--
         Icon packs
@@ -147,7 +147,6 @@
         Backups
     -->
     <string name="backupNow">Back up now</string>
-    <string name="restoreNow">Restore now</string>
     <string name="backupReminder">There have been changes since your last backup</string>
     <string name="backupPasswordMessage">Enter a password to securely encrypt your backup file. If you do not wish to password protect the file, leave the password empty.</string>
     <string name="password">Slaptažodis</string>
@@ -165,7 +164,7 @@
         Errors
     -->
     <string name="restoreFormatError">The backup could not be restored</string>
-    <string name="cameraPermissionError">The camera permission must be granted in order to scan a QR code</string>
+    <string name="cameraPermissionError">Fotoaparato kameros leidimas turi būti suteiktas, norint nuskenuoti „QR“ kodą</string>
     <string name="googlePlayNotInstalledError">„Google Play“ nėra įdiegta/-s Jūsų įrenginyje</string>
     <string name="filePickerMissing">Negalima atidaryti failo parinktuvo/-ės. Prašome įdiegti failų naršyklę.</string>
     <string name="filePickError">Klaida renkant failą</string>
@@ -200,7 +199,7 @@
     <string name="notPasswordProtected">Neapsaugota/-s slaptažodžiu</string>
     <string name="enableAutoBackup">Enable Auto Backup</string>
     <string name="enableAutoBackupMessage">Automatically back up to the selected storage location</string>
-    <string name="batOptim">Battery Optimisation</string>
+    <string name="batOptim">Baterijos/Akumuliatoriaus optimizacija</string>
     <string name="disableBatOptimMessage">On some devices, power settings might prevent backups from working correctly. If you are experiencing problems, try disabling battery optimisation for Stratum.</string>
     <string name="autoBackupFailureTitle">Auto Backup failed</string>
     <string name="autoBackupFailureText">The most recent auto backup failed to complete. File permissions might have expired, try setting the backup location again in the auto backup settings.</string>
@@ -260,8 +259,8 @@
     <string name="guideArrangeSummary">You can organise your authenticators into categories to find them easily. Furthermore, holding and dragging items will allow you to rearrange them in any order you like.</string>
     <string name="guideBackupTitle">Create a backup</string>
     <string name="guideBackupSummary">Don\'t get locked out of your accounts if you change device. Create a backup file and store it in a safe place. A backup can be restored at any time and protected with a password.</string>
-    <string name="guideWearOSTitle">Download the Wear OS companion</string>
-    <string name="guideWearOSSummary">If you have a Wear OS watch, you can download the companion app. You can view codes directly on your watch.</string>
+    <string name="guideWearOSTitle">Atsisiųsti prijungtinę „Wear OS“ programėlę</string>
+    <string name="guideWearOSSummary">Jeigu Jūs turite „Wear OS“ laikrodį, tada galite įdiegti prijungtinę „Stratum“ programėlę. Jūs galite peržiūrėti dviejų veiksnių kodus tiesiai per laikrodį be telefono.</string>
     <!--
         QR code scanner
     -->
@@ -277,7 +276,7 @@
     <string name="prefAutoBackupTitle">Auto Backup</string>
     <string name="prefAutoBackupSummary">Automatically back up to a specific location when changes are made. Disables backup reminders.</string>
     <string name="prefLanguageTitle">Kalba</string>
-    <string name="prefLanguageSummary">Choose a language to use throughout the app</string>
+    <string name="prefLanguageSummary">Pasirinkite kalbą, kurią norite naudoti/matyti programėlėje</string>
     <string name="prefTapToCopyTitle">Tap to Copy</string>
     <string name="prefTapToCopySummary">Copy the code to the clipboard when tapped</string>
     <string name="prefResetCopyCountTitle">Reset Copy Count</string>
@@ -292,7 +291,7 @@
     <string name="prefAllowBiometricsTitle">Biometrinis atrakinimas</string>
     <string name="prefAllowBiometricsSummary">Leisti atrakinti duomenų bazę su biometriniu tapatybės nustatymu</string>
     <string name="prefTimeoutTitle">Timeout</string>
-    <string name="prefTimeoutSummary">Set the time after which the database will lock once the app leaves the screen</string>
+    <string name="prefTimeoutSummary">Nustatykite laiką, po kurio, duomenų bazė užsirakins po programėlės nebebūvimo ekrane</string>
     <string name="prefTapToRevealTitle">Tap to Reveal</string>
     <string name="prefTapToRevealSummary">Hide codes until they are tapped. They will disappear after a few seconds.</string>
     <string name="prefTapToRevealDurationTitle">Tap to Reveal Duration</string>
@@ -304,13 +303,13 @@
     <string name="prefThemeSummary">Pasirinkite programėlės apipavidalinimą</string>
     <string name="prefViewModeTitle">Rodinys</string>
     <string name="prefViewModeSummary">Pasirinkite rodinio stilių, atpažintuvų sąraše</string>
-    <string name="prefCodeGroupSizeTitle">Code Group Size</string>
+    <string name="prefCodeGroupSizeTitle">Kodo/-ų grupės/-ių dydis</string>
     <string name="prefCodeGroupSizeSummary">Change the grouping of digits in a code</string>
     <string name="prefShowUsernamesTitle">Show Usernames</string>
     <string name="prefShowUsernamesSummary">Display the username beneath the issuer</string>
     <string name="prefDynamicColourTitle">Dynamic Colour</string>
     <string name="prefDynamicColourSummary">Dynamically set the accent colour based on your wallpaper</string>
-    <string name="prefAccentColourTitle">Accent Colour</string>
+    <string name="prefAccentColourTitle">Pabrėžimo spalva</string>
     <string name="prefAccentColourSummary">Choose an accent colour to use throughout the app</string>
     <string name="prefTransparentStatusBarTitle">Transparent Status Bar</string>
     <string name="prefTransparentStatusBarSummary">Make the list visible behind the status bar when scrolling</string>
@@ -329,7 +328,7 @@
     -->
     <string name="authTypeTime">Pagrįstas laiku („TOTP“)</string>
     <string name="authTypeCounter">Counter based (HOTP)</string>
-    <string name="authAlgorithmSHA1">SHA1 (default)</string>
+    <string name="authAlgorithmSHA1">„SHA1“ (numatyta/-s/-i)</string>
     <!-- Lock the app immediately when closed -->
     <string name="immediately">Iškart/Nedelsiant</string>
     <string name="timeout5Sec">5 sek.</string>
@@ -342,9 +341,9 @@
     <string name="timeout10Min">10 min.</string>
     <string name="systemDefault">System default</string>
     <string name="systemDefaultBlack">System default (black)</string>
-    <string name="lightTheme">Light theme</string>
-    <string name="darkTheme">Dark theme</string>
-    <string name="blackTheme">Black theme</string>
+    <string name="lightTheme">Šviesus apipavidalinimas</string>
+    <string name="darkTheme">Tamsus apipavidalinimas</string>
+    <string name="blackTheme">Juodas apipavidalinimas</string>
     <string name="defaultViewMode">Numatytasis</string>
     <string name="compactViewMode">Glaudus</string>
     <string name="tileViewMode">Išklotinė</string>
@@ -365,20 +364,20 @@
     <string name="deepPurple">Deep purple</string>
     <string name="indigo">Indigo</string>
     <string name="blue">Mėlyna/-s</string>
-    <string name="lightBlue">Light blue</string>
-    <string name="cyan">Cyan</string>
+    <string name="lightBlue">Šviesiai mėlyna/-s (melsva/-s)</string>
+    <string name="cyan">Žydra/-s (žalsvai mėlyna/-s)</string>
     <string name="teal">Teal</string>
     <string name="green">Žalia/-s</string>
     <string name="lightGreen">Light green</string>
     <string name="lime">Lime</string>
-    <string name="yellow">Yellow</string>
+    <string name="yellow">Geltona/-s</string>
     <string name="amber">Amber</string>
     <string name="orange">Oranžinė/-s</string>
     <string name="deepOrange">Deep orange</string>
     <!--
         Arrays / Intro
     -->
-    <string name="introWelcomeTitle">Welcome to Stratum</string>
+    <string name="introWelcomeTitle">Sveiki atvykę į „Stratum“</string>
     <string name="introCompatibilityTitle">Dviejų veiksnių tapatybės nustatymas</string>
     <string name="introBackupTitle">Backup and Restore</string>
     <string name="introCategoriesTitle">Kategorijos</string>

@@ -1,4 +1,4 @@
-Stratum is an open-source two factor authentication app for Android. It features encrypted backups, icons, categories and a high level of customisation. It also has a Wear OS companion app.
+Stratum is an open-source two factor authentication app for Android. It features encrypted backups, icons, categories and a high level of customisation. Jis tai pat turi „Wear OS“ prijungtinę programėlę.
 
 It supports TOTP (Time Based) and HOTP (Counter Based) authenticators using either SHA1, SHA256 or SHA512 hashing algorithms. Mobile-Otp (mOTP), Steam and Yandex are also supported.
 
@@ -30,4 +30,4 @@ In addition to your username and password, you will need a code provided by Stra
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+Ši programėlė yra praskirstyta su tikėjimu, kad ji bus naudinga, tačiau NESUTEIKIAMA JOKIA GARANTIJA; be jokios garantinės PAKLAUSOS, PARDAVIMO ar TIKIMUMO DĖL KAŽKO/TAM TIKRO TIKSLO. See the GNU General Public License for more details.
